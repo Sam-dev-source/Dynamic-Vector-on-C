@@ -41,6 +41,4 @@ gcc -Wall -Wextra -g -fsanitize=address -o vector Vector.c
 - <Confirme: checa se `realloc` devolveu NULL antes de sobrescrever o ponteiro?>
 - <Confirme: tem função para remover elementos?>
 
-## What I learned
-<2 ou 3 frases suas: o que muda entre array fixo e vetor dinâmico, por que
-usar uma variável temporária no realloc, por que dobrar a capacidade.>
+
