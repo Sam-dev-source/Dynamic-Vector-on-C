@@ -30,12 +30,9 @@ With AddressSanitizer, to catch memory errors:
 gcc -Wall -Wextra -g -fsanitize=address -o vector Vector.c
 ./vector
 ```
-
-## Example output
-```
-<cole aqui a saída real do seu programa>
-```
-
+## What I learn
+- Nesse projeto pequeno eu aprendi: Alocar memória, realocar memmória, ponteiros, liberar memória, evitar use-after-free e memory leaks,etc.
+  
 ## Known limitations
 - <Confirme: guarda só `int`? Não é genérico.>
 - <Confirme: checa se `realloc` devolveu NULL antes de sobrescrever o ponteiro?>
