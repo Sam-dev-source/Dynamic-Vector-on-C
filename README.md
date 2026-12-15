@@ -34,8 +34,8 @@ gcc -Wall -Wextra -g -fsanitize=address -o vector Vector.c
 - In this small project i learn: Aloc memory, realoc memory, free memory, avoid use-after-free e memory leaks,etc.
   
 ## Known limitations
-- <Confirme: guarda só `int`? Não é genérico.>
-- <Confirme: checa se `realloc` devolveu NULL antes de sobrescrever o ponteiro?>
-- <Confirme: tem função para remover elementos?>
+- <Confirme: save only `int`? No, it's generic.>
+- <Confirme: check If `realloc` bring back for ponter?>
+- <Confirme: have remove elements functiona?>
 
 
