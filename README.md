@@ -35,7 +35,7 @@ gcc -Wall -Wextra -g -fsanitize=address -o vector Vector.c
   
 ## Known limitations
 - <Confirme: save only `int`? No, it's generic.>
-- <Confirme: check If `realloc` bring back for ponter?>
+- <Confirme: check If `realloc` bring back for pointer?>
 - <Confirme: have remove elements functiona?>
 
 
